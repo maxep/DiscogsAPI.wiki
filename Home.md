@@ -24,30 +24,31 @@ The implementation is based on the [RestKit](http://restkit.org/) framework.
 
 ##User
 
-####User Identity
-- Identity
+#### User Identity
+- [Identity](https://github.com/maxep/DiscogsAPI/wiki/User#identity)
 - Profile
-    + Get Profile
+    + [Get Profile](https://github.com/maxep/DiscogsAPI/wiki/User#get-profile)
     + Edit Profile           (No supported)
 - User Submissions           (No supported)
 - User Contributions         (No supported)
-- User Collection
+
+#### User Collection
 - Collection
-    + Get Collection Folders
+    + [Get Collection Folders](https://github.com/maxep/DiscogsAPI/wiki/User#get-collection-folders)
     + Create Folder          (No supported)
 - Collection Folder
-    + Get Folder
+    + [Get Folder](https://github.com/maxep/DiscogsAPI/wiki/User#get-folder)
     + Edit Folder            (No supported)
     + Delete Folder          (No supported)
-- Get Collection Releases
+- [Get Collection Releases](https://github.com/maxep/DiscogsAPI/wiki/User#get-collection-releases)
 - Add To Collection Folder   (No supported)
 - Change Rating Of Release   (No supported)
 - Delete Instance From Folder (No supported)
 - List Custom Fields          (No supported)
 - Edit Fields Instance        (No supported)
 
-####User Wantlist
-- Wantlist
+#### User Wantlist
+- [Wantlist](https://github.com/maxep/DiscogsAPI/wiki/User#wantlist)
 - Add To Wantlist                   (No supported)
     + Add To Wantlist                   (No supported)
     + Edit Release In Wantlist          (No supported)
