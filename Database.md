@@ -66,7 +66,7 @@
     }];
 ```
 
-#### Label Releases
+##### Label Releases
 
 ```objective-c
     DGLabelReleasesRequest *request = [DGLabelReleasesRequest request];
