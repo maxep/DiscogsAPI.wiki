@@ -13,10 +13,10 @@ The implementation is based on the [RestKit](http://restkit.org/) framework.
 - [Release](https://github.com/maxep/DiscogsAPI/wiki/Database#release)
 - [Master Release](https://github.com/maxep/DiscogsAPI/wiki/Database#master-release)
 - [Master Release Versions](https://github.com/maxep/DiscogsAPI/wiki/Database#master-release-versions)
-- Artist
-- Artist Releases
-- Label
-- All Label Releases
+- [Artist](https://github.com/maxep/DiscogsAPI/wiki/Database#artist)
+- [Artist Releases](https://github.com/maxep/DiscogsAPI/wiki/Database#artist-releases)
+- [Label](https://github.com/maxep/DiscogsAPI/wiki/Database#label)
+- [All Label Releases](https://github.com/maxep/DiscogsAPI/wiki/Database#label-releases)
 - [Search](https://github.com/maxep/DiscogsAPI/wiki/Database#search)
 
 ##Images
