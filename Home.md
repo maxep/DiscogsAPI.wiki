@@ -20,7 +20,7 @@ The implementation is based on the [RestKit](http://restkit.org/) framework.
 - [Search](https://github.com/maxep/DiscogsAPI/wiki/Database#search)
 
 ##Images
-- Get Image
+- [Get Image](https://github.com/maxep/DiscogsAPI/wiki/Images#images)
 
 ##User
 
