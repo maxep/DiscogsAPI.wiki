@@ -4,9 +4,51 @@ An Objective-C interface for [Discogs API v2.0](http://www.discogs.com/developer
 
 The implementation is based on the [RestKit](http://restkit.org/) framework.
 
-##Features
-- Supports OAuth process and store the token in keychain.
-- Supports Discogs Auth.
-- Database support: Release, Master Release, Master Release Versions, Artist, Artist Releases, Label, All Label Releases, Search.
-- User support: Identify, Profile, Collection, Wantlist.
-- Image support.
+##Authentication
+- [Setup](https://github.com/maxep/DiscogsAPI/wiki/Authentication#authentication)
+- [Discogs Auth Flow](https://github.com/maxep/DiscogsAPI/wiki/Authentication#discogs-auth)
+- [OAuth Flow](https://github.com/maxep/DiscogsAPI/wiki/Authentication#oauth)
+
+##Database
+- [Release](https://github.com/maxep/DiscogsAPI/wiki/Database#release)
+- [Master Release](https://github.com/maxep/DiscogsAPI/wiki/Database#master-release)
+- [Master Release Versions](https://github.com/maxep/DiscogsAPI/wiki/Database#master-release-versions)
+- Artist
+- Artist Releases
+- Label
+- All Label Releases
+- [Search](https://github.com/maxep/DiscogsAPI/wiki/Database#search)
+
+##Images
+- Get Image
+
+##User
+
+####User Identity
+- Identity
+- Profile
+    + Get Profile
+    + Edit Profile           (No supported)
+- User Submissions           (No supported)
+- User Contributions         (No supported)
+- User Collection
+- Collection
+    + Get Collection Folders
+    + Create Folder          (No supported)
+- Collection Folder
+    + Get Folder
+    + Edit Folder            (No supported)
+    + Delete Folder          (No supported)
+- Get Collection Releases
+- Add To Collection Folder   (No supported)
+- Change Rating Of Release   (No supported)
+- Delete Instance From Folder (No supported)
+- List Custom Fields          (No supported)
+- Edit Fields Instance        (No supported)
+
+####User Wantlist
+- Wantlist
+- Add To Wantlist                   (No supported)
+    + Add To Wantlist                   (No supported)
+    + Edit Release In Wantlist          (No supported)
+    + Delete Release From Wantlist      (No supported)
