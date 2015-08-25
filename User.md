@@ -42,7 +42,7 @@
 ###### Get Collection Folders
 
 ```objective-c
-    [DiscogsAPI.client.user getCollectionFolders:@"rodneyfool" success:^(DGCollectionFolders *collection) {
+    [DiscogsAPI.client.user.collection getCollectionFolders:@"rodneyfool" success:^(DGCollectionFolders *collection) {
         NSLog(@"Folders: %@", collection.folders);
     } failure:^(NSError *error) {
         NSLog(@"Error: %@", error);
@@ -55,7 +55,7 @@
     request.userName = @"rodneyfool";
     request.folderID = @3;
 
-    [DiscogsAPI.client.user getCollectionFolder:request success:^(DGCollectionFolder *folder) {
+    [DiscogsAPI.client.user.collection getCollectionFolder:request success:^(DGCollectionFolder *folder) {
         NSLog(@"Folder: %@", folder);
     } failure:^(NSError *error) {
         NSLog(@"Error: %@", error);
@@ -72,7 +72,7 @@
     request.pagination.page     = @3;
     request.pagination.perPage  = @25;
     
-    [DiscogsAPI.client.user getCollectionReleases:request success:^(DGCollectionReleasesResponse *folder) {
+    [DiscogsAPI.client.user.collection getCollectionReleases:request success:^(DGCollectionReleasesResponse *folder) {
         NSLog(@"Releases: %@", folder.releases);
     } failure:^(NSError *error) {
         NSLog(@"Error: %@", error);
@@ -89,7 +89,7 @@
     request.pagination.page     = @3;
     request.pagination.perPage  = @25;
     
-    [DiscogsAPI.client.user getWantlist:request success:^(DGWantlistResponse *response) {
+    [DiscogsAPI.client.user.wantlist getWantlist:request success:^(DGWantlistResponse *response) {
         NSLog(@"Releases: %@", response.releases);
     } failure:^(NSError *error) {
         NSLog(@"Error: %@", error);
@@ -103,12 +103,11 @@
     request.releaseID   = @1;
     request.userName    = @"rodneyfool";
     
-    [DiscogsAPI.client.user addToWantlist:request success:^(DGWant *want) {
+    [DiscogsAPI.client.user.wantlist addToWantlist:request success:^(DGWant *want) {
         NSLog(@"Want: %@", want);
     } failure:^(NSError *error) {
         NSLog(@"Error: %@", error);
     }];
-
 ```
 
 ###### Edit Release In Wantlist
@@ -119,7 +118,7 @@
     request.userName    = @"rodneyfool";
     request.notes       = @"Test";
         
-    [DiscogsAPI.client.user editReleaseInWantlist:request success:^(DGWant *want) {
+    [DiscogsAPI.client.user.wantlist editReleaseInWantlist:request success:^(DGWant *want) {
         NSLog(@"Want: %@", want);  
     } failure:^(NSError *error) {
         NSLog(@"Error: %@", error);
@@ -134,10 +133,9 @@
     request.releaseID   = @1;
     request.userName    = @"rodneyfool";
         
-    [DiscogsAPI.client.user deleteReleaseFromWantlist:request success:^() {
+    [DiscogsAPI.client.user.wantlist deleteReleaseFromWantlist:request success:^() {
         NSLog(@"Success");
     } failure:^(NSError *error) {
         NSLog(@"Error: %@", error);
     }];
-
 ```
