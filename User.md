@@ -21,6 +21,23 @@
     }];
 ```
 
+###### Edit Profile
+
+```objective-c
+    DGProfile *profile = [DGProfile profile];
+    profile.userName    = @"vreon";
+    profile.name        = @"Nicolas Cage";
+    profile.homePage    = @"www.discogs.com";
+    profile.location    = @"Portland";
+    profile.profile     = @"I am a Discogs user!";
+
+    [DiscogsAPI.client.user postProfile:profile success:^(DGProfile *profile) {
+        NSLog(@"Profile: %@", profile);
+    } failure:^(NSError *error) {
+        NSLog(@"Error: %@", error);
+    }];
+```
+
 #### Collection
 ###### Get Collection Folders
 
