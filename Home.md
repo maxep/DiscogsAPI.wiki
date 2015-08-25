@@ -28,7 +28,7 @@ The implementation is based on the [RestKit](http://restkit.org/) framework.
 - [Identity](https://github.com/maxep/DiscogsAPI/wiki/User#identity)
 - Profile
     + [Get Profile](https://github.com/maxep/DiscogsAPI/wiki/User#get-profile)
-    + Edit Profile           (No supported)
+    + [Edit Profile](https://github.com/maxep/DiscogsAPI/wiki/User#edit-profile)
 - User Submissions           (No supported)
 - User Contributions         (No supported)
 
@@ -48,8 +48,7 @@ The implementation is based on the [RestKit](http://restkit.org/) framework.
 - Edit Fields Instance        (No supported)
 
 #### User Wantlist
-- [Wantlist](https://github.com/maxep/DiscogsAPI/wiki/User#wantlist)
-- Add To Wantlist                   (No supported)
-    + Add To Wantlist                   (No supported)
-    + Edit Release In Wantlist          (No supported)
-    + Delete Release From Wantlist      (No supported)
+- [Get Wantlist](https://github.com/maxep/DiscogsAPI/wiki/User#get-wantlist)
+- [Add Release To Wantlist](https://github.com/maxep/DiscogsAPI/wiki/User#add-release-to-wantlist)
+- [Edit Release In Wantlist](https://github.com/maxep/DiscogsAPI/wiki/User#edit-release-in-wantlist)
+- [Delete Release From Wantlist](https://github.com/maxep/DiscogsAPI/wiki/User#delete-release-from-wantlist)
