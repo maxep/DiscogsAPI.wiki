@@ -64,6 +64,8 @@
 
 #### Wantlist
 
+###### Get Wantlist
+
 ```objective-c
     DGWantlistRequest *request = [DGWantlistRequest request];
     request.userName = @"rodneyfool";
@@ -75,4 +77,50 @@
     } failure:^(NSError *error) {
         NSLog(@"Error: %@", error);
     }];
+```
+
+###### Add Release To Wantlist
+
+```objective-c
+    DGWantRequest *request = [DGWantRequest request];
+    request.releaseID   = @1;
+    request.userName    = @"rodneyfool";
+    
+    [DiscogsAPI.client.user addToWantlist:request success:^(DGWant *want) {
+        NSLog(@"Want: %@", want);
+    } failure:^(NSError *error) {
+        NSLog(@"Error: %@", error);
+    }];
+
+```
+
+###### Edit Release In Wantlist
+
+```objective-c
+    DGWantRequest *request = [DGWantRequest request];
+    request.releaseID   = @1;
+    request.userName    = @"rodneyfool";
+    request.notes       = @"Test";
+        
+    [DiscogsAPI.client.user editReleaseInWantlist:request success:^(DGWant *want) {
+        NSLog(@"Want: %@", want);  
+    } failure:^(NSError *error) {
+        NSLog(@"Error: %@", error);
+    }];
+
+```
+
+###### Delete Release From Wantlist
+
+```objective-c
+    DGWantRequest *request = [DGWantRequest request];
+    request.releaseID   = @1;
+    request.userName    = @"rodneyfool";
+        
+    [DiscogsAPI.client.user deleteReleaseFromWantlist:request success:^() {
+        NSLog(@"Success");
+    } failure:^(NSError *error) {
+        NSLog(@"Error: %@", error);
+    }];
+
 ```
