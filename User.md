@@ -31,7 +31,7 @@
     profile.location    = @"Portland";
     profile.profile     = @"I am a Discogs user!";
 
-    [DiscogsAPI.client.user postProfile:profile success:^(DGProfile *profile) {
+    [DiscogsAPI.client.user editProfile:profile success:^(DGProfile *profile) {
         NSLog(@"Profile: %@", profile);
     } failure:^(NSError *error) {
         NSLog(@"Error: %@", error);
