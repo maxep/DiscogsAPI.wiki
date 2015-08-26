@@ -41,9 +41,9 @@ The implementation is based on the [RestKit](http://restkit.org/) framework.
     + Edit Folder            (No supported)
     + Delete Folder          (No supported)
 - [Get Collection Releases](https://github.com/maxep/DiscogsAPI/wiki/User#get-collection-releases)
-- Add To Collection Folder   (No supported)
-- Change Rating Of Release   (No supported)
-- Delete Instance From Folder (No supported)
+- [Add To Collection Folder](https://github.com/maxep/DiscogsAPI/wiki/User#add-to-collection-folder)
+- [Change Rating Of Release](https://github.com/maxep/DiscogsAPI/wiki/User#change-rating-of-release)
+- [Delete Instance From Folder](https://github.com/maxep/DiscogsAPI/wiki/User#delete-instance-from-folder)
 - List Custom Fields          (No supported)
 - Edit Fields Instance        (No supported)
 
