@@ -78,7 +78,53 @@
         NSLog(@"Error: %@", error);
     }];
 ```
+###### Add To Collection Folder
 
+```objective-c
+    DGAddToCollectionFolderRequest *request = [DGAddToCollectionFolderRequest request];
+    request.userName  = @"rodneyfool";
+    request.folderID  = @3;
+    request.releaseID = @ 130076;
+    
+    [DiscogsAPI.client.user.collection addToCollectionFolder:request success:^(DGAddToCollectionFolderResponse *response) {
+        NSLog(@"Response: %@", response);
+    } failure:^(NSError *error) {
+        NSLog(@"Error: %@", error);
+    }];
+```
+
+###### Change Rating Of Release
+
+```objective-c
+    DGChangeRatingOfReleaseRequest *request = [DGChangeRatingOfReleaseRequest request];
+    request.userName    = @"rodneyfool";
+    request.releaseID   = @ 130076;
+    request.folderID    = @4;
+    request.instanceID  = @1;
+    request.rating      = @5;
+    
+    [DiscogsAPI.client.user.collection changeRatingOfRelease:request success:^{
+        NSLog(@"Success");
+    } failure:^(NSError *error) {
+        NSLog(@"Error: %@", error);
+    }];
+```
+
+###### Delete Instance From Folder
+
+```objective-c
+    DGReleaseInstanceRequest *request = [DGReleaseInstanceRequest request];
+    request.userName    = @"rodneyfool";
+    request.releaseID   = @130076;
+    request.folderID    = @3;
+    request.instanceID  = @1;
+    
+    [DiscogsAPI.client.user.collection deleteInstanceFromFolder:request success:^{
+        NSLog(@"Success");
+    } failure:^(NSError *error) {
+        NSLog(@"Error: %@", error);
+    }];
+```
 #### Wantlist
 
 ###### Get Wantlist
