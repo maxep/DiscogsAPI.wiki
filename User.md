@@ -48,6 +48,21 @@
         NSLog(@"Error: %@", error);
     }];
 ```
+
+###### Create Folder
+
+```objective-c
+    DGCreateCollectionFolderRequest *request = [DGCreateCollectionFolderRequest request];
+    request.userName = @"rodneyfool";
+    request.folderName = @"My favorites";
+    
+    [DiscogsAPI.client.user.collection createCollectionFolder:request success:^(DGCollectionFolder *folder) {
+        NSLog(@"Folder: %@", folder);
+        [self editFolder:folder];
+    } failure:^(NSError *error) {
+        NSLog(@"Error: %@", error);
+    }];
+```
 ###### Get Folder
 
 ```objective-c
@@ -57,6 +72,38 @@
 
     [DiscogsAPI.client.user.collection getCollectionFolder:request success:^(DGCollectionFolder *folder) {
         NSLog(@"Folder: %@", folder);
+    } failure:^(NSError *error) {
+        NSLog(@"Error: %@", error);
+    }];
+```
+
+###### Edit Folder
+
+```objective-c
+    DGCollectionFolderRequest *request = [DGCollectionFolderRequest request];
+    request.userName = @"rodneyfool";
+    request.folderID = @3;
+    request.name = @"An Example Folder";
+    
+    [DiscogsAPI.client.user.collection editCollectionFolder:request success:^(DGCollectionFolder *folder) {
+        NSLog(@"Folder: %@", folder);
+        [self deleteFolder:folder];
+    } failure:^(NSError *error) {
+        NSLog(@"Error: %@", error);
+    }];
+```
+###### Delete Folder
+
+```objective-c
+    DGCollectionFolderRequest *request = [DGCollectionFolderRequest request];
+    request.userName = @"rodneyfool";
+    request.folderID = @3;
+    
+    [DiscogsAPI.client.user.collection deleteCollectionFolder:request success:^(DGCollectionFolder *folder) {
+        NSLog(@"Folder: %@", folder);
+        
+        [self getFolders];
+        
     } failure:^(NSError *error) {
         NSLog(@"Error: %@", error);
     }];
@@ -120,6 +167,34 @@
     request.instanceID  = @1;
     
     [DiscogsAPI.client.user.collection deleteInstanceFromFolder:request success:^{
+        NSLog(@"Success");
+    } failure:^(NSError *error) {
+        NSLog(@"Error: %@", error);
+    }];
+```
+
+###### List Custom Fields
+
+```objective-c
+    [DiscogsAPI.client.user.collection getCollectionFields:@"rodneyfool" success:^(NSArray *fields) {
+        NSLog(@"Fields: %@", fields);
+    } failure:^(NSError *error) {
+        NSLog(@"Error: %@", error);
+    }];
+```
+
+###### Edit Fields Instance
+
+```objective-c
+    DGEditFieldsInstanceRequest *request = [DGEditFieldsInstanceRequest request];
+    request.userName    = @"rodneyfool";
+    request.releaseID   = @130076;
+    request.folderID    = @3;
+    request.instanceID  = @1;
+    request.fieldID     = @8;
+    request.value       = @"foo";
+    
+    [DiscogsAPI.client.user.collection editFieldsInstance:request success:^{
         NSLog(@"Success");
     } failure:^(NSError *error) {
         NSLog(@"Error: %@", error);
