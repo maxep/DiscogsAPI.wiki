@@ -35,17 +35,17 @@ The implementation is based on the [RestKit](http://restkit.org/) framework.
 #### User Collection
 - Collection
     + [Get Collection Folders](https://github.com/maxep/DiscogsAPI/wiki/User#get-collection-folders)
-    + Create Folder          (No supported)
+    + [Create Folder](https://github.com/maxep/DiscogsAPI/wiki/User#create-folder)
 - Collection Folder
     + [Get Folder](https://github.com/maxep/DiscogsAPI/wiki/User#get-folder)
-    + Edit Folder            (No supported)
-    + Delete Folder          (No supported)
+    + [Edit Folder](https://github.com/maxep/DiscogsAPI/wiki/User#edit-folder)
+    + [Delete Folder](https://github.com/maxep/DiscogsAPI/wiki/User#delete-folder)
 - [Get Collection Releases](https://github.com/maxep/DiscogsAPI/wiki/User#get-collection-releases)
 - [Add To Collection Folder](https://github.com/maxep/DiscogsAPI/wiki/User#add-to-collection-folder)
 - [Change Rating Of Release](https://github.com/maxep/DiscogsAPI/wiki/User#change-rating-of-release)
 - [Delete Instance From Folder](https://github.com/maxep/DiscogsAPI/wiki/User#delete-instance-from-folder)
-- List Custom Fields          (No supported)
-- Edit Fields Instance        (No supported)
+- [List Custom Fields](https://github.com/maxep/DiscogsAPI/wiki/User#list-custom-fields)
+- [Edit Fields Instance](https://github.com/maxep/DiscogsAPI/wiki/User#edit-fields-instance)
 
 #### User Wantlist
 - [Get Wantlist](https://github.com/maxep/DiscogsAPI/wiki/User#get-wantlist)
