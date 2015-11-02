@@ -58,7 +58,6 @@
     
     [DiscogsAPI.client.user.collection createCollectionFolder:request success:^(DGCollectionFolder *folder) {
         NSLog(@"Folder: %@", folder);
-        [self editFolder:folder];
     } failure:^(NSError *error) {
         NSLog(@"Error: %@", error);
     }];
@@ -87,7 +86,6 @@
     
     [DiscogsAPI.client.user.collection editCollectionFolder:request success:^(DGCollectionFolder *folder) {
         NSLog(@"Folder: %@", folder);
-        [self deleteFolder:folder];
     } failure:^(NSError *error) {
         NSLog(@"Error: %@", error);
     }];
@@ -101,9 +99,6 @@
     
     [DiscogsAPI.client.user.collection deleteCollectionFolder:request success:^(DGCollectionFolder *folder) {
         NSLog(@"Folder: %@", folder);
-        
-        [self getFolders];
-        
     } failure:^(NSError *error) {
         NSLog(@"Error: %@", error);
     }];
